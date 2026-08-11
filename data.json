@@ -1,0 +1,32 @@
+[
+    {
+        "id" : 1,
+        "nome" : "Paulo",
+        "turma" : "2° ANO",
+        "curso" : "DS"
+    },
+    {
+        "id" : 2,
+        "nome" : "Rafael",
+        "turma" : "2° ANO",
+        "curso" : "DS"
+    },
+    {   
+        "id" : 3,
+        "nome" : "Krenak",
+        "turma" : "2° ANO",
+        "curso" : "DS"
+    },
+    {
+        "id" : 4,
+        "nome" : "Mateus",
+        "turma" : "2° ANO",
+        "curso" : "DS"
+    },
+    {
+        "id" : 5,
+        "nome" : "Lucas",
+        "turma" : "2° ANO",
+        "curso" : "DS"
+    }
+]
